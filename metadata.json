@@ -1,0 +1,6 @@
+{
+  "name": "Interview Operating System",
+  "description": "An AI-powered recruiter coordinator and agentic evaluation platform for resume parsing, matching, and interviewing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
